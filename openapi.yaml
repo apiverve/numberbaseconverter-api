@@ -29,14 +29,19 @@ paths:
           schema:
             type: string
           required: true
-          description: The number to convert
+          description: >-
+            The number to convert. Prefixes matching the base (0x or # for hex,
+            0b for binary, 0o for octal) and space or underscore digit grouping
+            are accepted
           example: '255'
         - name: from
           in: query
           schema:
             type: integer
           required: false
-          description: 'Source base (default: 10)'
+          description: >-
+            Source base (default: 10, or the base a 0x, #, 0b or 0o prefix
+            names)
           example: 10
         - name: to
           in: query
