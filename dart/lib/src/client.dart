@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/numberbaseconverter?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [value] (required) - The number to convert
-/// * [from] - Source base (default: 10) [min: 2, max: 36]
+/// * [value] (required) - The number to convert. Prefixes matching the base (0x or # for hex, 0b for binary, 0o for octal) and space or underscore digit grouping are accepted
+/// * [from] - Source base (default: 10, or the base a 0x, #, 0b or 0o prefix names) [min: 2, max: 36]
 /// * [to] - Target base (returns all common bases if not specified) [min: 2, max: 36]
 class NumberbaseconverterClient {
   final String apiKey;
